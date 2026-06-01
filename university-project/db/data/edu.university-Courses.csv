@@ -1,0 +1,7 @@
+code,title,description,credits,maxStudents,currentEnrolled,semester,department_code,professor_ID,schedule,roomNumber,isActive
+CS101,Data Structures,Core subject,4,60,40,1,CS,1,"MWF 10:00-11:00",A101,true
+CS102,DBMS,Database systems,4,60,45,2,CS,4,"TTh 11:00-12:30",A102,true
+CS103,Algorithms,Advanced algorithms,4,50,30,3,CS,5,"MWF 09:00-10:00",A103,true
+EC101,Circuits,Basic circuits,3,60,35,1,EC,2,"TTh 09:00-10:30",B201,true
+ME101,Thermodynamics,Mechanical basics,4,50,25,2,ME,3,"MWF 11:00-12:00",C301,true
+CS104,Operating Systems,System design,4,60,50,4,CS,1,"TTh 02:00-03:30",A104,true

@@ -1,0 +1,6 @@
+ID,fromCity,toCity,distance,estimatedHours,tollCharges
+1,Bangalore,Mysore,150,3,200
+2,Bangalore,Chennai,350,6,500
+3,Bangalore,Hyderabad,570,10,800
+4,Mysore,Mangalore,250,5,400
+5,Chennai,Hyderabad,600,11,900

@@ -1,0 +1,9 @@
+ID,patient_ID,doctor_ID,appointmentDate,appointmentTime,status,reason,notes,fee
+1,1,1,2025-05-10,10:00:00,Scheduled,Chest Pain,Initial checkup,800
+2,2,2,2025-05-10,11:00:00,Completed,Headache,Prescribed medicine,900
+3,3,3,2025-05-11,09:30:00,Scheduled,Fracture,Need X-ray,700
+4,4,4,2025-05-11,12:00:00,Cancelled,Fever,Patient cancelled,600
+5,5,5,2025-05-12,14:00:00,Scheduled,Skin Allergy,Under observation,500
+6,1,6,2025-05-12,15:00:00,Completed,Heart Checkup,Routine visit,850
+7,2,1,2025-05-13,10:30:00,NoShow,Follow up,Patient missed,800
+8,3,2,2025-05-13,11:30:00,Scheduled,Migraine,First consultation,900

@@ -1,0 +1,7 @@
+ID,registrationNumber,type,make,model,year,capacity,fuelType,status
+1,KA01AB1234,Van,Tata,Ace,2020,800,Diesel,Available
+2,KA02CD5678,Truck,AshokLeyland,Dost,2019,2000,Diesel,Available
+3,KA03EF9012,Bike,Bajaj,Pulsar,2021,150,Petrol,OnTrip
+4,KA04GH3456,Van,Tata,Winger,2020,900,CNG,Available
+5,KA05IJ7890,Truck,Tata,Prima,2018,3000,Diesel,Maintenance
+``

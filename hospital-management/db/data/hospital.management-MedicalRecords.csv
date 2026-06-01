@@ -1,0 +1,6 @@
+ID,patient_ID,doctor_ID,appointment_ID,diagnosis,prescription,testRecommended,recordDate
+1,1,1,1,Heart pain,Tablets ECG,X-ray,2025-05-10
+2,2,2,2,Migraine,Painkillers,CT Scan,2025-05-10
+3,3,3,3,Fracture,Plaster,X-ray,2025-05-11
+4,4,4,4,Fever,Paracetamol,Blood Test,2025-05-11
+5,5,5,5,Skin Allergy,Ointment,Skin Test,2025-05-12

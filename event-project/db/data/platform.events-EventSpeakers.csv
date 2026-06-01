@@ -1,0 +1,5 @@
+event_ID,speaker_ID,topic,sessionTime,duration
+1,1,AI Trends,10:00:00,60
+1,2,Cloud Scaling,11:00:00,45
+2,3,DevOps CI/CD,09:30:00,90
+3,4,Cybersecurity,14:00:00,60

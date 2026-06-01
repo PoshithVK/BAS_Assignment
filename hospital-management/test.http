@@ -1,0 +1,36 @@
+### Get all doctors
+GET http://localhost:4004/odata/v4/hospital/Doctors
+
+### Get doctors filtered by specialization
+GET http://localhost:4004/odata/v4/hospital/Doctors?$filter=specialization eq 'Cardiology'
+
+### Get all patients
+GET http://localhost:4004/odata/v4/hospital/Patients
+
+### Get patients filtered by blood group
+GET http://localhost:4004/odata/v4/hospital/Patients?$filter=bloodGroup eq 'A+'
+
+### Get all appointments
+GET http://localhost:4004/odata/v4/hospital/Appointments
+
+### Get appointments by date
+GET http://localhost:4004/odata/v4/hospital/Appointments?$filter=appointmentDate eq 2025-05-10
+
+### Create new patient
+POST http://localhost:4004/odata/v4/hospital/Patients
+Content-Type: application/json
+
+{
+  "firstName": "Rahul",
+  "lastName": "Kumar",
+  "gender": "Male",
+  "bloodGroup": "A+"
+}
+
+### Update appointment status
+PATCH http://localhost:4004/odata/v4/hospital/Appointments(1)
+Content-Type: application/json
+
+{
+  "status": "Completed"
+}

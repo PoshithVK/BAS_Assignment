@@ -1,0 +1,42 @@
+### Get all courses
+GET http://localhost:4004/odata/v4/university/Courses
+
+### Filter courses by semester
+GET http://localhost:4004/odata/v4/university/Courses?$filter=semester eq 1
+
+### Get students with CGPA > 8
+GET http://localhost:4004/odata/v4/university/Students?$filter=cgpa gt 8
+
+### Create student
+POST http://localhost:4004/odata/v4/university/Students
+Content-Type: application/json
+
+{
+  "rollNumber": "CS200",
+  "firstName": "Arjun",
+  "lastName": "Rao",
+  "cgpa": 8.9
+}
+
+### Create enrollment
+POST http://localhost:4004/odata/v4/university/Enrollments
+Content-Type: application/json
+
+{
+  "student_ID": 1,
+  "course_code": "CS101"
+}
+
+### Get enrollments for a student
+GET http://localhost:4004/odata/v4/university/Enrollments?$filter=student_ID eq 1
+
+### Courses with available seats
+GET http://localhost:4004/odata/v4/university/Courses?$filter=currentEnrolled lt maxStudents
+
+### Update grade
+PATCH http://localhost:4004/odata/v4/university/Enrollments(student_ID=1,course_code='CS101')
+Content-Type: application/json
+
+{
+  "grade": "A"
+}

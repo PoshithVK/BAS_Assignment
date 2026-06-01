@@ -1,0 +1,4 @@
+ID,name,address,city,capacity,type
+1,Hall A,BTM Layout,Bangalore,200,Auditorium
+2,Conference Room,HSR Layout,Bangalore,100,ConferenceHall
+3,Open Ground,Whitefield,Bangalore,500,Outdoor

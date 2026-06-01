@@ -1,0 +1,5 @@
+ID,name,licenseNumber,licenseExpiry,phone,email,experience,rating,status,vehicle_ID,joinDate
+1,Raj Kumar,DL12345,2027-05-10,9876500001,raj@gmail.com,5,4.5,Available,1,2022-01-10
+2,Amit Singh,DL22345,2026-06-10,9876500002,amit@gmail.com,4,4.2,OnTrip,2,2021-03-15
+3,Vikram Das,DL32345,2025-07-10,9876500003,vikram@gmail.com,6,4.8,Available,3,2020-05-20
+4,Ravi Nair,DL42345,2026-08-10,9876500004,ravi@gmail.com,3,4.0,OnLeave,4,2023-02-25

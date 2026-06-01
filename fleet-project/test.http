@@ -1,0 +1,32 @@
+### Get available vehicles
+GET http://localhost:4004/odata/v4/logistics/Vehicles?$filter=status eq 'Available'
+
+### Get shipments in transit
+GET http://localhost:4004/odata/v4/logistics/Shipments?$filter=status eq 'InTransit'
+
+### Get shipments for customer
+GET http://localhost:4004/odata/v4/logistics/Shipments?$filter=customer_ID eq 1
+
+### Create new shipment
+POST http://localhost:4004/odata/v4/logistics/Shipments
+Content-Type: application/json
+
+{
+  "trackingNumber": "TRK999",
+  "pickupCity": "Bangalore",
+  "deliveryCity": "Pune"
+}
+
+### Update shipment to delivered
+PATCH http://localhost:4004/odata/v4/logistics/Shipments(1)
+Content-Type: application/json
+
+{
+  "status": "Delivered"
+}
+
+### Get routes between cities
+GET http://localhost:4004/odata/v4/logistics/Routes?$filter=fromCity eq 'Bangalore'
+
+### Drivers sorted by rating
+GET http://localhost:4004/odata/v4/logistics/Drivers?$orderby=rating desc

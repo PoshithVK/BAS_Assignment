@@ -1,0 +1,4 @@
+ID,title,description,eventType,venue_ID,startDate,endDate,maxAttendees,registeredCount,status
+1,Tech Conference,Annual tech event,Conference,1,2025-06-01,2025-06-02,200,50,Published
+2,AI Workshop,Hands-on workshop,Workshop,2,2025-06-05,2025-06-05,100,30,Published
+3,Startup Meetup,Networking event,Meetup,3,2025-06-10,2025-06-10,150,70,Draft

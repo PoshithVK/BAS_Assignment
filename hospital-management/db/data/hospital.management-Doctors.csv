@@ -1,0 +1,7 @@
+ID,firstName,lastName,specialization,qualification,experience,fee,department_ID,phone,email,availableDays,isActive
+1,Raj,Sharma,Cardiology,MBBS MD,10,800,1,9876500001,raj.sharma@gmail.com,"Mon,Tue,Wed",true
+2,Anita,Rao,Neurology,MBBS DM,8,900,2,9876500002,anita.rao@gmail.com,"Mon,Thu,Fri",true
+3,Vikram,Mehta,Orthopedics,MBBS MS,12,700,3,9876500003,vikram.mehta@gmail.com,"Tue,Wed,Sat",true
+4,Sneha,Iyer,Pediatrics,MBBS MD,6,600,4,9876500004,sneha.iyer@gmail.com,"Mon,Wed,Fri",true
+5,Karan,Verma,Dermatology,MBBS MD,5,500,1,9876500005,karan.verma@gmail.com,"Tue,Thu",true
+6,Neha,Kapoor,Cardiology,MBBS DM,9,850,1,9876500006,neha.kapoor@gmail.com,"Mon,Tue",true

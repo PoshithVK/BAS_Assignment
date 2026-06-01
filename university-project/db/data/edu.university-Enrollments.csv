@@ -1,0 +1,13 @@
+student_ID,course_code,enrollmentDate,status,grade,gradePoints,attendancePercent
+1,CS101,2025-01-10,Enrolled,A,9,90
+2,CS101,2025-01-10,Completed,B,8,85
+3,CS102,2025-01-12,Enrolled,,0,75
+4,CS103,2025-01-15,Enrolled,,0,80
+5,EC101,2025-01-11,Completed,A,9,92
+6,ME101,2025-01-13,Enrolled,,0,70
+7,CS104,2025-01-14,Dropped,,0,60
+8,CS102,2025-01-12,Completed,B,8,88
+1,CS103,2025-01-16,Enrolled,,0,82
+2,CS104,2025-01-17,Enrolled,,0,79
+6,CS101,2025-01-10,Completed,A,9,91
+8,CS103,2025-01-12,Enrolled,,0,83  

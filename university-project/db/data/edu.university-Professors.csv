@@ -1,0 +1,6 @@
+ID,firstName,lastName,email,phone,department_code,designation,joinDate,salary,officeRoom
+1,Raj,Sharma,raj@gmail.com,9876500001,CS,Full,2015-06-10,120000,101
+2,Anita,Rao,anita@gmail.com,9876500002,EC,Associate,2017-07-15,100000,202
+3,Vikram,Mehta,vikram@gmail.com,9876500003,ME,Assistant,2019-08-20,80000,303
+4,Sneha,Iyer,sneha@gmail.com,9876500004,CS,Associate,2016-03-25,95000,104
+5,Karan,Verma,karan@gmail.com,9876500005,CS,Assistant,2020-11-05,70000,105

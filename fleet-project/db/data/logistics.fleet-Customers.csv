@@ -1,0 +1,6 @@
+ID,name,company,email,address,city,pincode,gstNumber,tier
+1,Rahul,ABC Pvt Ltd,rahul@gmail.com,BTM Layout,Bangalore,560076,GST001,Premium
+2,Priya,XYZ Ltd,priya@gmail.com,HSR Layout,Bangalore,560102,GST002,Regular
+3,Rohan,LMN Corp,rohan@gmail.com,Indiranagar,Bangalore,560038,GST003,Enterprise
+4,Kavya,DEF Ltd,kavya@gmail.com,Whitefield,Bangalore,560066,GST004,Regular
+``

@@ -1,0 +1,6 @@
+ID,firstName,lastName,dateOfBirth,gender,bloodGroup,phone,email,address,emergencyContact,registrationDate
+1,Amit,Kumar,1990-05-12,Male,A+,9876510001,amit@gmail.com,Bangalore,9876511001,2025-05-01
+2,Priya,Sharma,1985-09-20,Female,B+,9876510002,priya@gmail.com,Bangalore,9876511002,2025-05-02
+3,Rohan,Das,2000-03-15,Male,O+,9876510003,rohan@gmail.com,Bangalore,9876511003,2025-05-03
+4,Kavya,Reddy,1998-11-10,Female,AB+,9876510004,kavya@gmail.com,Bangalore,9876511004,2025-05-04
+5,Arjun,Nair,1992-07-25,Male,A-,9876510005,arjun@gmail.com,Bangalore,9876511005,2025-05-05

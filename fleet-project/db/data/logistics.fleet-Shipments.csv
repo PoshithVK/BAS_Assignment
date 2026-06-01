@@ -1,0 +1,9 @@
+ID,trackingNumber,pickupCity,deliveryCity,customer_ID,driver_ID,vehicle_ID,status,paymentStatus
+1,TRK001,Bangalore,Mysore,1,1,1,Booked,Pending
+2,TRK002,Bangalore,Chennai,2,2,2,InTransit,Paid
+3,TRK003,Bangalore,Hyderabad,3,3,3,PickedUp,Pending
+4,TRK004,Chennai,Hyderabad,4,2,2,Delivered,Paid
+5,TRK005,Mysore,Bangalore,1,1,1,OutForDelivery,Pending
+6,TRK006,Bangalore,Mangalore,2,4,4,Booked,Pending
+7,TRK007,Bangalore,Chennai,3,3,3,InTransit,Paid
+8,TRK008,Mysore,Hyderabad,4,2,2,Booked,Pending

@@ -1,0 +1,6 @@
+ID,name,email,phone,company,designation,expertise,rating
+1,Rahul Sharma,rahul@gmail.com,9876500001,Google,Senior Dev,AI,4.5
+2,Priya Rao,priya@gmail.com,9876500002,Microsoft,Manager,Cloud,4.2
+3,Arjun Mehta,arjun@gmail.com,9876500003,Amazon,Architect,DevOps,4.7
+4,Neha Kapoor,neha@gmail.com,9876500004,Infosys,Lead,Security,4.1
+5,Vikram Singh,vikram@gmail.com,9876500005,TCS,Consultant,Data,4.3

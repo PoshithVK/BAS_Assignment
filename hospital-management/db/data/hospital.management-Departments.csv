@@ -1,0 +1,5 @@
+ID,name,floor,head,capacity,phone,isActive
+1,Cardiology,1,Dr Raj Sharma,20,9876501001,true
+2,Neurology,2,Dr Anita Rao,15,9876501002,true
+3,Orthopedics,3,Dr Vikram Mehta,18,9876501003,true
+4,Pediatrics,4,Dr Sneha Iyer,10,9876501004,true
